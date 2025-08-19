@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Всі повідомлення</title>
+  </head>
+  <body>
+    <h1>Збережені повідомлення</h1>
+    {% if messages %}
+    <ul>
+      {% for time, msg in messages.items() %}
+      <li>
+        <strong>{{ msg.username }}</strong> ({{ time }}): {{ msg.message }}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>Повідомлень ще немає.</p>
+    {% endif %}
+    <br />
+    <a href="/">На головну</a>
+  </body>
+</html>
